@@ -1,4 +1,23 @@
 User-agent: *
 Allow: /
 
+# 검색엔진과 AI 검색 서비스의 수집을 허용합니다
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
 Sitemap: https://hny04094.github.io/yu-customs/sitemap.xml

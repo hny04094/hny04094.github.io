@@ -1,23 +1,36 @@
+# 검색엔진은 모두 허용합니다
 User-agent: *
 Allow: /
 
-# 검색엔진과 AI 검색 서비스의 수집을 허용합니다
 User-agent: Googlebot
-Allow: /
-
 User-agent: Yeti
 Allow: /
 
+# 답변에 원문 링크를 보여 주는 AI 검색은 허용합니다
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
 User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
 Allow: /
+
+# AI 학습과 자료 모음용 수집은 거부합니다
+# 이용 기준: https://hny04094.github.io/yu-customs/content-policy.html
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: AI2Bot
+User-agent: Omgilibot
+User-agent: Timpibot
+User-agent: img2dataset
+Disallow: /
 
 Sitemap: https://hny04094.github.io/yu-customs/sitemap.xml
